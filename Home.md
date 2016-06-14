@@ -8,5 +8,5 @@ Further, BluePyOpt provides methods for setting up both small- and large-scale o
 
 # External use cases
 
-* Using BluePyOpt to optimise BRIAN 2 models: https://gist.github.com/mstimberg/fc202e19382d2344fb0b7c4b2d24a758
-* Using BluePyOpt to optimise PyNN / NEST models: https://github.com/apdavison/BluePyOpt/tree/pynn-models/bluepyopt/ephys_pyNN
+* Using BluePyOpt to optimise BRIAN 2 models by Marcel Stimberg: https://gist.github.com/mstimberg/fc202e19382d2344fb0b7c4b2d24a758
+* Using BluePyOpt to optimise PyNN / NEST models by Andrew Davison: https://github.com/apdavison/BluePyOpt/tree/pynn-models/bluepyopt/ephys_pyNN
