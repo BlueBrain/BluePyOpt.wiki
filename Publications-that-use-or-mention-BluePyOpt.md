@@ -338,6 +338,9 @@ QC 20180305\.
 Estudio del impacto de la dinámica neuronal en el procesamiento de información en la capa granular del cerebelo\.
 2021\.
 URL: [http://hdl\.handle\.net/10481/70162](http://hdl.handle.net/10481/70162)\.  
+* Abdulrahman Alqahtani\.
+*A multi\-domain continuum model of electrical stimulation of healthy and degenerate retina*\.
+PhD thesis, School of Biomedical Engineering, UNSW, 2019\.  
 
 
 ## Posters that use BluePyOpt
