@@ -146,6 +146,10 @@ Data\-driven reduction of dendritic morphologies with preserved dendro\-somatic 
 Reduced inhibition in depression impairs stimulus processing in human cortical microcircuits\.
 *Cell Reports*, 38\(2\):110232, January 2022\.
 [doi:10\.1016/j\.celrep\.2021\.110232](https://doi.org/10.1016/j.celrep.2021.110232)\.  
+* Sarah Hunt, Yoni Leibner, Eline J Mertens, Natalí Barros\-Zulaica, Lida Kanari, Tim S Heistek, Mahesh M Karnani, Romy Aardse, René Wilbers, Djai B Heyer, Natalia A Goriounova, Matthijs B Verhoog, Guilherme Testa\-Silva, Joshua Obermayer, Tamara Versluis, Ruth Benavides\-Piccione, Philip de Witt\-Hamer, Sander Idema, David P Noske, Johannes C Baayen, Ed S Lein, Javier DeFelipe, Henry Markram, Huibert D Mansvelder, Felix Schürmann, Idan Segev, and Christiaan P J de Kock\.
+Strong and reliable synaptic communication between pyramidal neurons in adult human cerebral cortex\.
+*Cerebral Cortex*, pages bhac246, July 2022\.
+[doi:10\.1093/cercor/bhac246](https://doi.org/10.1093/cercor/bhac246)\.  
 * Jan\-Matthis Lueckmann, Pedro J\. Gonçalves, Giacomo Bassetto, Kaan Öcal, Marcel Nonnenmacher, and Jakob H\. Macke\.
 Flexible statistical inference for mechanistic models of neural dynamics\.
 In *Proceedings of the 31st International Conference on Neural Information Processing Systems*, NIPS'17, 1289–1299\. Red Hook, NY, USA, 2017\. Curran Associates Inc\.  
@@ -296,6 +300,14 @@ Integrating the Allen Brain Institute Cell Types Database into Automated Neurosc
 Exploring hyper\-parameter spaces of neuroscience models on high performance computers with Learning to Learn\.
 February 2022\.
 [arXiv:2202\.13822](https://arxiv.org/abs/2202.13822)\.  
+* Olivia Eriksson, Upinder Singh Bhalla, Kim T Blackwell, Sharon M Crook, Daniel Keller, Andrei Kramer, Marja\-Leena Linne, Ausra Saudargienė, Rebecca C Wade, and Jeanette Hellgren Kotaleski\.
+Combining hypothesis\- and data\-driven neuroscience modeling in FAIR workflows\.
+*eLife*, 11:e69013, July 2022\.
+[doi:10\.7554/eLife\.69013](https://doi.org/10.7554/eLife.69013)\.  
+* Peter Jedlicka, Alexander D\. Bird, and Hermann Cuntz\.
+Pareto optimality, economy–effectiveness trade\-offs and ion channel degeneracy: improving population modelling for single neurons\.
+*Open Biology*, 12\(7\):220073, July 2022\.
+[doi:10\.1098/rsob\.220073](https://doi.org/10.1098/rsob.220073)\.  
 * Jan\-Matthis Lueckmann, Giacomo Bassetto, Theofanis Karaletsos, and Jakob H\. Macke\.
 Likelihood\-free inference with emulator networks\.
 In Francisco Ruiz, Cheng Zhang, Dawen Liang, and Thang Bui, editors, *Proceedings of The 1st Symposium on Advances in Approximate Bayesian Inference*, volume 96 of Proceedings of Machine Learning Research, 32–53\. PMLR, 02 Dec 2019\.
