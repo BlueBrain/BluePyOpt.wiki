@@ -10,22 +10,42 @@ Neuronal population models reveal specific linear conductance controllers suffic
 NeuroGPU: Accelerating multi\-compartment, biophysically detailed neuron simulations on GPUs\.
 *Journal of Neuroscience Methods*, 366:109400, January 2022\.
 [doi:10\.1016/j\.jneumeth\.2021\.109400](https://doi.org/10.1016/j.jneumeth.2021.109400)\.  
+* Géza Berecki, Alexander Bryson, Jan Terhag, Snezana Maljevic, Elena V\. Gazina, Sean L\. Hill, and Steven Petrou\.
+\\emph SCN1A gain of function in early infantile encephalopathy\.
+*Annals of Neurology*, 85\(4\):514–525, April 2019\.
+[doi:10\.1002/ana\.25438](https://doi.org/10.1002/ana.25438)\.  
+* Luca Leonardo Bologna, Roberto Smiriglia, Carmen Alina Lupascu, Shailesh Appukuttan, Andrew P\. Davison, Genrich Ivaska, Jean\-Denis Courcol, and Michele Migliore\.
+The EBRAINS Hodgkin\-Huxley Neuron Builder: An online resource for building data\-driven neuron models\.
+*Frontiers in Neuroinformatics*, 16:991609, September 2022\.
+[doi:10\.3389/fninf\.2022\.991609](https://doi.org/10.3389/fninf.2022.991609)\.  
 * Alexander Bryson, Robert John Hatch, Bas\-Jan Zandt, Christian Rossert, Samuel F\. Berkovic, Christopher A\. Reid, David B\. Grayden, Sean L\. Hill, and Steven Petrou\.
 GABA\-mediated tonic inhibition differentially modulates gain in functional subtypes of cortical interneurons\.
 *Proceedings of the National Academy of Sciences*, 117\(6\):3192–3202, February 2020\.
 [doi:10\.1073/pnas\.1906369117](https://doi.org/10.1073/pnas.1906369117)\.  
+* Alessio Paolo Buccino, Tanguy Damart, Julian Bartram, Darshan Mandge, Xiaohan Xue, Mickael Zbili, Tobias Gänswein, Aurélien Jaquier, Vishalini Emmenegger, Henry Markram, Andreas Hierlemann, and Werner Van Geit\.
+A multi\-modal fitting approach to construct single\-neuron models with patch clamp and high\-density microelectrode arrays\.
+Preprint, Neuroscience, August 2022\.
+[doi:10\.1101/2022\.08\.03\.502468](https://doi.org/10.1101/2022.08.03.502468)\.  
 * Anatoly Buchin, Rebecca de Frates, Anirban Nandi, Rusty Mann, Peter Chong, Lindsay Ng, Jeremy Miller, Rebecca Hodge, Brian Kalmbach, Soumita Bose, Ueli Rutishauser, Stephen McConoughey, Ed Lein, Jim Berg, Staci Sorensen, Ryder Gwinn, Christof Koch, Jonathan Ting, and Costas A\. Anastassiou\.
 Multi\-modal characterization and simulation of human epileptic circuitry\.
 Preprint, Neuroscience, April 2020\.
 [doi:10\.1101/2020\.04\.24\.060178](https://doi.org/10.1101/2020.04.24.060178)\.  
 * Giuseppe Chindemi, Marwan Abdellah, Oren Amsalem, Ruth Benavides\-Piccione, Vincent Delattre, Michael Doron, András Ecker, Aurélien T\. Jaquier, James King, Pramod Kumbhar, Caitlin Monney, Rodrigo Perin, Christian Rössert, Anil M\. Tuncel, Werner Van Geit, Javier DeFelipe, Michael Graupner, Idan Segev, Henry Markram, and Eilif B\. Muller\.
 A calcium\-based plasticity model for predicting long\-term potentiation and depression in the neocortex\.
-*Nature Communications*, 13\(1\):3038, December 2022\.
+*Nature Communications*, 13\(1\):3038, June 2022\.
 [doi:10\.1038/s41467\-022\-30214\-w](https://doi.org/10.1038/s41467-022-30214-w)\.  
+* Tanguy Damart, Werner Van Geit, and Henry Markram\.
+Data driven building of realistic neuron model using IBEA and CMA evolution strategies\.
+In *Proceedings of the 2020 Genetic and Evolutionary Computation Conference Companion*, 35–36\. Cancún Mexico, July 2020\. ACM\.
+[doi:10\.1145/3377929\.3398161](https://doi.org/10.1145/3377929.3398161)\.  
 * Michael Doron, Idan Segev, and Dafna Shahaf\.
 Discovering Unexpected Local Nonlinear Interactions in Scientific Black\-box Models\.
 In *Proceedings of the 25th ACM SIGKDD International Conference on Knowledge Discovery &amp; Data Mining*, 425–435\. Anchorage AK USA, July 2019\. ACM\.
 [doi:10\.1145/3292500\.3330886](https://doi.org/10.1145/3292500.3330886)\.  
+* András Ecker, Armando Romani, Sára Sáray, Szabolcs Káli, Michele Migliore, Joanne Falck, Sigrun Lange, Audrey Mercer, Alex M\. Thomson, Eilif Muller, Michael W\. Reimann, and Srikanth Ramaswamy\.
+Data\-driven integration of hippocampal \\textsc CA1 synaptic physiology \\emph in Silico\.
+*Hippocampus*, 30\(11\):1129–1145, November 2020\.
+[doi:10\.1002/hipo\.23220](https://doi.org/10.1002/hipo.23220)\.  
 * András Ecker, Bence Bagi, Eszter Vértes, Orsolya Steinbach\-Németh, Mária R Karlócai, Orsolya I Papp, István Miklós, Norbert Hájos, Tamás F Freund, Attila I Gulyás, and Szabolcs Káli\.
 Hippocampal sharp wave\-ripples and the associated sequence replay emerge from structured synaptic interactions in a network model of area CA3\.
 *eLife*, 11:e71850, January 2022\.
@@ -42,10 +62,18 @@ Preprint, Neuroscience, June 2019\.
 Training deep neural density estimators to identify mechanistic models of neural dynamics\.
 *eLife*, 9:e56261, September 2020\.
 [doi:10\.7554/eLife\.56261](https://doi.org/10.7554/eLife.56261)\.  
+* Alexandre Guet\-McCreight, Homeira Moradi Chameh, Frank Mazza, Thomas D\. Prevot, Taufik A\. Valiante, Etienne Sibille, and Etay Hay\.
+In\-silico testing of new pharmacology for restoring inhibition and human cortical function in depression\.
+Preprint, Neuroscience, February 2023\.
+[doi:10\.1101/2023\.02\.22\.529541](https://doi.org/10.1101/2023.02.22.529541)\.  
 * J\. J\. Johannes Hjorth, Jeanette Hellgren Kotaleski, and Alexander Kozlov\.
 Predicting Synaptic Connectivity for Large\-Scale Microcircuit Simulations Using Snudda\.
 *Neuroinformatics*, 19\(4\):685–701, October 2021\.
 [doi:10\.1007/s12021\-021\-09531\-w](https://doi.org/10.1007/s12021-021-09531-w)\.  
+* Sarah Hunt, Yoni Leibner, Eline J Mertens, Natalí Barros\-Zulaica, Lida Kanari, Tim S Heistek, Mahesh M Karnani, Romy Aardse, René Wilbers, Djai B Heyer, Natalia A Goriounova, Matthijs B Verhoog, Guilherme Testa\-Silva, Joshua Obermayer, Tamara Versluis, Ruth Benavides\-Piccione, Philip de Witt\-Hamer, Sander Idema, David P Noske, Johannes C Baayen, Ed S Lein, Javier DeFelipe, Henry Markram, Huibert D Mansvelder, Felix Schürmann, Idan Segev, and Christiaan P J de Kock\.
+Strong and reliable synaptic communication between pyramidal neurons in adult human cerebral cortex\.
+*Cerebral Cortex*, pages bhac246, July 2022\.
+[doi:10\.1093/cercor/bhac246](https://doi.org/10.1093/cercor/bhac246)\.  
 * Elisabetta Iavarone, Jane Yi, Ying Shi, Bas\-Jan Zandt, Christian O'Reilly, Werner Van Geit, Christian Rössert, Henry Markram, and Sean L\. Hill\.
 Experimentally\-constrained biophysical models of tonic and burst firing modes in thalamocortical neurons\.
 *PLOS Computational Biology*, 15\(5\):e1006753, May 2019\.
@@ -58,6 +86,10 @@ Preprint, Neuroscience, March 2022\.
 H\-Channels Contribute to Divergent Intrinsic Membrane Properties of Supragranular Pyramidal Neurons in Human versus Mouse Cerebral Cortex\.
 *Neuron*, 100\(5\):1194&ndash;1208\.e5, December 2018\.
 [doi:10\.1016/j\.neuron\.2018\.10\.012](https://doi.org/10.1016/j.neuron.2018.10.012)\.  
+* Alexander Ladd, Kyung Geun Kim, Jan Balewski, Kristofer Bouchard, and Roy Ben\-Shalom\.
+Scaling and Benchmarking an Evolutionary Algorithm for Constructing Biophysical Neuronal Models\.
+*Frontiers in Neuroinformatics*, 16:882552, June 2022\.
+[doi:10\.3389/fninf\.2022\.882552](https://doi.org/10.3389/fninf.2022.882552)\.  
 * Daniele Linaro, Matthew J\. Levy, and David L\. Hunt\.
 Cell type\-specific mechanisms of information transfer in data\-driven biophysical models of hippocampal CA3 principal neurons\.
 *PLOS Computational Biology*, 18\(4\):e1010071, April 2022\.
@@ -76,7 +108,7 @@ Cerebellar Golgi cell models predict dendritic processing and mechanisms of syna
 [doi:10\.1371/journal\.pcbi\.1007937](https://doi.org/10.1371/journal.pcbi.1007937)\.  
 * Stefano Masoli, Marialuisa Tognolina, Umberto Laforenza, Francesco Moccia, and Egidio D'Angelo\.
 Parameter tuning differentiates granule cell subtypes enriching transmission properties at the cerebellum input stage\.
-*Communications Biology*, 3\(1\):222, December 2020\.
+*Communications Biology*, 3\(1\):222, May 2020\.
 [doi:10\.1038/s42003\-020\-0953\-x](https://doi.org/10.1038/s42003-020-0953-x)\.  
 * Stefano Masoli, Martina F\. Rizza, Martina Sgritta, Werner Van Geit, Felix Schürmann, and Egidio D'Angelo\.
 Single Neuron Optimization as a Basis for Accurate Biophysical Modeling: The Case of Cerebellar Granule Cells\.
@@ -98,22 +130,23 @@ In *2020 International Joint Conference on Neural Networks \(IJCNN\)*, 1–7\. G
 Cellular Classes in the Human Brain Revealed In Vivo by Heartbeat\-Related Modulation of the Extracellular Action Potential Waveform\.
 *Cell Reports*, 30\(10\):3536&ndash;3551\.e6, March 2020\.
 [doi:10\.1016/j\.celrep\.2020\.02\.027](https://doi.org/10.1016/j.celrep.2020.02.027)\.  
-* Anirban Nandi, Tom Chartrand, Werner Van Geit, Anatoly Buchin, Zizhen Yao, Soo Yeun Lee, Yina Wei, Brian Kalmbach, Brian Lee, Ed Lein, Jim Berg, Uygar Sümbül, Christof Koch, Bosiljka Tasic, and Costas A\. Anastassiou\.
-Single\-neuron models linking electrophysiology, morphology and transcriptomics across cortical cell types\.
-Preprint, Neuroscience, April 2020\.
-[doi:10\.1101/2020\.04\.09\.030239](https://doi.org/10.1101/2020.04.09.030239)\.  
 * J\. Christopher Octeau, Mohitkumar R\. Gangwani, Sushmita L\. Allam, Duy Tran, Shuhan Huang, Tuan M\. Hoang\-Trong, Peyman Golshani, Timothy H\. Rumbell, James R\. Kozloski, and Baljit S\. Khakh\.
 Transient, Consequential Increases in Extracellular Potassium Ions Accompany Channelrhodopsin2 Excitation\.
 *Cell Reports*, 27\(8\):2249&ndash;2261\.e7, May 2019\.
 [doi:10\.1016/j\.celrep\.2019\.04\.078](https://doi.org/10.1016/j.celrep.2019.04.078)\.  
+* Maria Reva, Christian Rössert, Alexis Arnaudon, Tanguy Damart, Darshan Mandge, Anıl Tuncel, Srikanth Ramaswamy, Henry Markram, and Werner Van Geit\.
+A universal workflow for creation, validation and generalization of detailed neuronal models\.
+Preprint, Neuroscience, December 2022\.
+[doi:10\.1101/2022\.12\.13\.520234](https://doi.org/10.1101/2022.12.13.520234)\.  
 * Martina Francesca Rizza, Francesca Locatelli, Stefano Masoli, Diana Sánchez\-Ponce, Alberto Muñoz, Francesca Prestori, and Egidio D'Angelo\.
 Stellate cell computational modeling predicts signal filtering in the molecular layer circuit of cerebellum\.
-*Scientific Reports*, 11\(1\):3873, December 2021\.
+*Scientific Reports*, 11\(1\):3873, February 2021\.
 [doi:10\.1038/s41598\-021\-83209\-w](https://doi.org/10.1038/s41598-021-83209-w)\.  
-* Nadia Rosenberg, Maria Reva, Leonardo Restivo, Marc Briquet, Yann Bernardinelli, Anne\-Bérengère Rocher, Henry Markram, and Jean\-Yves Chatton\.
-Overexpression of UCP4 in astrocytic mitochondria prevents multilevel dysfunctions in a mouse model of Alzheimer's disease\.
-Preprint, Neuroscience, January 2022\.
-[doi:10\.1101/2022\.01\.25\.477694](https://doi.org/10.1101/2022.01.25.477694)\.  
+* Armando Romani, Felix Schürmann, Henry Markram, and Michele Migliore\.
+Reconstruction of the Hippocampus\.
+In Michele Giugliano, Mario Negrello, and Daniele Linaro, editors, *Computational Modelling of the Brain*, volume 1359, pages 261–283\.
+Springer International Publishing, Cham, 2022\.
+[doi:10\.1007/978\-3\-030\-89439\-9\_11](https://doi.org/10.1007/978-3-030-89439-9_11)\.  
 * Timothy Rumbell and James Kozloski\.
 Dimensions of control for subthreshold oscillations and spontaneous firing in dopamine neurons\.
 *PLOS Computational Biology*, 15\(9\):e1007375, September 2019\.
@@ -130,6 +163,11 @@ Preprint, Neuroscience, April 2020\.
 Structure and function of axo\-axonic inhibition\.
 *eLife*, 10:e73783, December 2021\.
 [doi:10\.7554/eLife\.73783](https://doi.org/10.7554/eLife.73783)\.  
+* Felix Schürmann, Jean\-Denis Courcol, and Srikanth Ramaswamy\.
+Computational Concepts for Reconstructing and Simulating Brain Tissue\.
+In Michele Giugliano, Mario Negrello, and Daniele Linaro, editors, *Computational Modelling of the Brain*, volume 1359, pages 237–259\.
+Springer International Publishing, Cham, 2022\.
+[doi:10\.1007/978\-3\-030\-89439\-9\_10](https://doi.org/10.1007/978-3-030-89439-9_10)\.  
 * Vladislav Sekulić, Feng Yi, Tavita Garrett, Alexandre Guet\-McCreight, J\. Josh Lawrence, and Frances K\. Skinner\.
 Integration of Within\-Cell Experimental Data With Multi\-Compartmental Modeling Predicts H\-Channel Densities and Distributions in Hippocampal OLM Cells\.
 *Frontiers in Cellular Neuroscience*, 14:277, September 2020\.
@@ -138,6 +176,14 @@ Integration of Within\-Cell Experimental Data With Multi\-Compartmental Modeling
 Statistical Emulation of Neural Simulators: Application to Neocortical L2/3 Large Basket Cells\.
 *Frontiers in Big Data*, 5:789962, March 2022\.
 [doi:10\.3389/fdata\.2022\.789962](https://doi.org/10.3389/fdata.2022.789962)\.  
+* Zhenyang Sun, David Crompton, Milad Lankarany, and Frances K Skinner\.
+Reduced oriens\-lacunosum/moleculare \(OLM\) cell model identifies biophysical current balances for \\emph in Vivo theta frequency spiking resonance\.
+Preprint, Neuroscience, October 2022\.
+[doi:10\.1101/2022\.10\.20\.513073](https://doi.org/10.1101/2022.10.20.513073)\.  
+* René Wilbers, Anna A\. Galakhova, Tim S\. Heistek, Verjinia D\. Metodieva, Jim Hagemann, Djai B\. Heyer, Eline J\. Mertens, Suixin Deng, Sander Idema, Philip C\. de Witt Hamer, David P\. Noske, Paul van Schie, Ivar Kommers, Guoming Luan, Tianfu Li, Yousheng Shu, Christiaan P\.J\. de Kock, Huibert D\. Mansvelder, and Natalia A\. Goriounova\.
+Structural and functional specializations of human fast spiking neurons support fast cortical signaling\.
+Preprint, Neuroscience, November 2022\.
+[doi:10\.1101/2022\.11\.29\.518193](https://doi.org/10.1101/2022.11.29.518193)\.  
 * Willem AM Wybo, Jakob Jordan, Benjamin Ellenberger, Ulisses Marti Mengual, Thomas Nevian, and Walter Senn\.
 Data\-driven reduction of dendritic morphologies with preserved dendro\-somatic responses\.
 *eLife*, 10:e60936, January 2021\.
@@ -146,21 +192,17 @@ Data\-driven reduction of dendritic morphologies with preserved dendro\-somatic 
 Reduced inhibition in depression impairs stimulus processing in human cortical microcircuits\.
 *Cell Reports*, 38\(2\):110232, January 2022\.
 [doi:10\.1016/j\.celrep\.2021\.110232](https://doi.org/10.1016/j.celrep.2021.110232)\.  
-* Sarah Hunt, Yoni Leibner, Eline J Mertens, Natalí Barros\-Zulaica, Lida Kanari, Tim S Heistek, Mahesh M Karnani, Romy Aardse, René Wilbers, Djai B Heyer, Natalia A Goriounova, Matthijs B Verhoog, Guilherme Testa\-Silva, Joshua Obermayer, Tamara Versluis, Ruth Benavides\-Piccione, Philip de Witt\-Hamer, Sander Idema, David P Noske, Johannes C Baayen, Ed S Lein, Javier DeFelipe, Henry Markram, Huibert D Mansvelder, Felix Schürmann, Idan Segev, and Christiaan P J de Kock\.
-Strong and reliable synaptic communication between pyramidal neurons in adult human cerebral cortex\.
-*Cerebral Cortex*, pages bhac246, July 2022\.
-[doi:10\.1093/cercor/bhac246](https://doi.org/10.1093/cercor/bhac246)\.  
 * Jan\-Matthis Lueckmann, Pedro J\. Gonçalves, Giacomo Bassetto, Kaan Öcal, Marcel Nonnenmacher, and Jakob H\. Macke\.
 Flexible statistical inference for mechanistic models of neural dynamics\.
 In *Proceedings of the 31st International Conference on Neural Information Processing Systems*, NIPS'17, 1289–1299\. Red Hook, NY, USA, 2017\. Curran Associates Inc\.  
-* András Ecker, Armando Romani, Sára Sáray, Szabolcs Káli, Michele Migliore, Joanne Falck, Sigrun Lange, Audrey Mercer, Alex M\. Thomson, Eilif Muller, Michael W\. Reimann, and Srikanth Ramaswamy\.
-Data\-driven integration of hippocampal ca1 synaptic physiology in silico\.
-*Hippocampus*, 30\(11\):1129&ndash;1145, 2020\.
-URL: [https://onlinelibrary\.wiley\.com/doi/abs/10\.1002/hipo\.23220](https://onlinelibrary.wiley.com/doi/abs/10.1002/hipo.23220), [arXiv:https://onlinelibrary\.wiley\.com/doi/pdf/10\.1002/hipo\.23220](https://arxiv.org/abs/https://onlinelibrary.wiley.com/doi/pdf/10.1002/hipo.23220), [doi:https://doi\.org/10\.1002/hipo\.23220](https://doi.org/https://doi.org/10.1002/hipo.23220)\.  
-* Géza Berecki, Alexander Bryson, Jan Terhag, Snezana Maljevic, Elena V\. Gazina, Sean L\. Hill, and Steven Petrou\.
-Scn1a gain of function in early infantile encephalopathy\.
-*Annals of Neurology*, 85\(4\):514&ndash;525, 2019\.
-URL: [https://onlinelibrary\.wiley\.com/doi/abs/10\.1002/ana\.25438](https://onlinelibrary.wiley.com/doi/abs/10.1002/ana.25438), [arXiv:https://onlinelibrary\.wiley\.com/doi/pdf/10\.1002/ana\.25438](https://arxiv.org/abs/https://onlinelibrary.wiley.com/doi/pdf/10.1002/ana.25438), [doi:https://doi\.org/10\.1002/ana\.25438](https://doi.org/https://doi.org/10.1002/ana.25438)\.  
+* Anirban Nandi, Tom Chartrand, Werner Van Geit, Anatoly Buchin, Zizhen Yao, Soo Yeun Lee, Yina Wei, Brian Kalmbach, Brian Lee, Ed Lein, Jim Berg, Uygar Sümbül, Christof Koch, and Costas A Anastassiou\.
+Single\-neuron models linking electrophysiology, morphology and transcriptomics across cortical cell types\.
+*Cell Reports*, 2022\.
+[doi:10\.1016/j\.celrep\.2022\.111176](https://doi.org/10.1016/j.celrep.2022.111176)\.  
+* Nadia Rosenberg, Maria Reva, Francesca Binda, Leonardo Restivo, Pauline Depierre, Julien Puyal, Marc Briquet, Yann Bernardinelli, Anne\-Bérengère Rocher, Henry Markram, and Jean\-Yves Chatton\.
+Overexpression of ucp4 in astrocytic mitochondria prevents multilevel dysfunctions in a mouse model of alzheimer's disease\.
+*Glia*, 71\(4\):957&ndash;973, 2023\.
+URL: [https://onlinelibrary\.wiley\.com/doi/abs/10\.1002/glia\.24317](https://onlinelibrary.wiley.com/doi/abs/10.1002/glia.24317), [arXiv:https://onlinelibrary\.wiley\.com/doi/pdf/10\.1002/glia\.24317](https://arxiv.org/abs/https://onlinelibrary.wiley.com/doi/pdf/10.1002/glia.24317), [doi:https://doi\.org/10\.1002/glia\.24317](https://doi.org/https://doi.org/10.1002/glia.24317)\.  
 
 
 ## Scientific papers that mention BluePyOpt
@@ -170,12 +212,12 @@ Preprint, Neuroscience, June 2020\.
 [doi:10\.1101/2020\.05\.31\.126466](https://doi.org/10.1101/2020.05.31.126466)\.  
 * Oren Amsalem, Guy Eyal, Noa Rogozinski, Michael Gevaert, Pramod Kumbhar, Felix Schürmann, and Idan Segev\.
 An efficient analytical reduction of detailed nonlinear neuron models\.
-*Nature Communications*, 11\(1\):288, December 2020\.
+*Nature Communications*, 11\(1\):288, January 2020\.
 [doi:10\.1038/s41467\-019\-13932\-6](https://doi.org/10.1038/s41467-019-13932-6)\.  
-* Omar Awile, Pramod Kumbhar, Nicolas Cornu, Salvador Dura\-Bernal, James Gonzalo King, Olli Lupton, Ioannis Magkanaris, Robert A\. McDougal, Adam J\.H\. Newton, Fernando Pereira, Alexandru Săvulescu, Nicholas T\. Carnevale, William W\. Lytton, Michael L\. Hines, and Felix Schürmann\.
+* Omar Awile, Pramod Kumbhar, Nicolas Cornu, Salvador Dura\-Bernal, James Gonzalo King, Olli Lupton, Ioannis Magkanaris, Robert A\. McDougal, Adam J\. H\. Newton, Fernando Pereira, Alexandru Săvulescu, Nicholas T\. Carnevale, William W\. Lytton, Michael L\. Hines, and Felix Schürmann\.
 Modernizing the NEURON Simulator for Sustainability, Portability, and Performance\.
-Preprint, Neuroscience, March 2022\.
-[doi:10\.1101/2022\.03\.03\.482816](https://doi.org/10.1101/2022.03.03.482816)\.  
+*Frontiers in Neuroinformatics*, 16:884046, June 2022\.
+[doi:10\.3389/fninf\.2022\.884046](https://doi.org/10.3389/fninf.2022.884046)\.  
 * Marcel Beining, Lucas Alberto Mongiat, Stephan Wolfgang Schwarzacher, Hermann Cuntz, and Peter Jedlicka\.
 T2N as a new tool for robust electrophysiological modeling demonstrated for mature and adult\-born dentate granule cells\.
 *eLife*, 6:e26517, November 2017\.
@@ -192,6 +234,10 @@ The EBRAINS NeuroFeatureExtract: An Online Resource for the Extraction of Neural
 A Metric for Evaluating Neural Input Representation in Supervised Learning Networks\.
 *Frontiers in Neuroscience*, 12:913, December 2018\.
 [doi:10\.3389/fnins\.2018\.00913](https://doi.org/10.3389/fnins.2018.00913)\.  
+* Michael Deistler, Pedro J\. Goncalves, and Jakob H\. Macke\.
+Truncated proposals for scalable and hassle\-free simulation\-based inference\.
+November 2022\.
+[arXiv:2210\.04815](https://arxiv.org/abs/2210.04815)\.  
 * Antonio Díaz\-Parra, Zachary Osborn, Santiago Canals, David Moratal, and Olaf Sporns\.
 Structural and functional, empirical and modeled connectivity in the cerebral cortex of the rat\.
 *NeuroImage*, 159:170–184, October 2017\.
@@ -204,6 +250,14 @@ NetPyNE, a tool for data\-driven multiscale modeling of brain circuits\.
 Biocytin Recovery and 3D Reconstructions of Filled Hippocampal CA2 Interneurons\.
 *Journal of Visualized Experiments*, pages 58592, November 2018\.
 [doi:10\.3791/58592](https://doi.org/10.3791/58592)\.  
+* Olivia Eriksson, Upinder Singh Bhalla, Kim T Blackwell, Sharon M Crook, Daniel Keller, Andrei Kramer, Marja\-Leena Linne, Ausra Saudargienė, Rebecca C Wade, and Jeanette Hellgren Kotaleski\.
+Combining hypothesis\- and data\-driven neuroscience modeling in FAIR workflows\.
+*eLife*, 11:e69013, July 2022\.
+[doi:10\.7554/eLife\.69013](https://doi.org/10.7554/eLife.69013)\.  
+* Elishai Ezra\-Tsur, Oren Amsalem, Lea Ankri, Pritish Patil, Idan Segev, and Michal Rivlin\-Etzion\.
+Realistic retinal modeling unravels the differential role of excitation and inhibition to starburst amacrine cells in direction selectivity\.
+*PLOS Computational Biology*, 17\(12\):e1009754, December 2021\.
+[doi:10\.1371/journal\.pcbi\.1009754](https://doi.org/10.1371/journal.pcbi.1009754)\.  
 * Jorgen Jensen Farner, Hakon Weydahl, Ruben Jahren, Ola Huse Ramstad, Stefano Nichele, and Kristine Heiney\.
 Evolving spiking neuron cellular automata and networks to emulate in vitro neuronal activity\.
 In *2021 IEEE Symposium Series on Computational Intelligence \(SSCI\)*, 1–10\. Orlando, FL, USA, December 2021\. IEEE\.
@@ -222,12 +276,16 @@ The Role of Hub Neurons in Modulating Cortical Dynamics\.
 [doi:10\.3389/fncir\.2021\.718270](https://doi.org/10.3389/fncir.2021.718270)\.  
 * Nathan W\. Gouwens, Jim Berg, David Feng, Staci A\. Sorensen, Hongkui Zeng, Michael J\. Hawrylycz, Christof Koch, and Anton Arkhipov\.
 Systematic generation of biophysically detailed models for diverse cortical neuron types\.
-*Nature Communications*, 9\(1\):710, December 2018\.
+*Nature Communications*, 9\(1\):710, February 2018\.
 [doi:10\.1038/s41467\-017\-02718\-3](https://doi.org/10.1038/s41467-017-02718-3)\.  
 * Robin Gutzen, Michael von Papen, Guido Trensch, Pietro Quaglio, Sonja Grün, and Michael Denker\.
 Reproducible Neural Network Simulations: Statistical Methods for Model Validation on the Level of Network Activity Data\.
 *Frontiers in Neuroinformatics*, 12:90, December 2018\.
 [doi:10\.3389/fninf\.2018\.00090](https://doi.org/10.3389/fninf.2018.00090)\.  
+* Darrell Haufler, Shinya Ito, Christof Koch, and Anton Arkhipov\.
+Simulations of cortical networks using spatially extended conductance\-based neuronal models\.
+*The Journal of Physiology*, pages JP284030, January 2023\.
+[doi:10\.1113/JP284030](https://doi.org/10.1113/JP284030)\.  
 * Raghu Sesha Iyengar, Madhav Vinodh Pithapuram, Avinash Kumar Singh, and Mohan Raghavan\.
 Curated Model Development Using NEUROiD: A Web\-Based NEUROmotor Integration and Design Platform\.
 *Frontiers in Neuroinformatics*, 13:56, August 2019\.
@@ -244,6 +302,10 @@ Dynamic causal modeling for calcium imaging: Exploration of differential effecti
 Computational synthesis of cortical dendritic morphologies\.
 *Cell Reports*, 39\(1\):110586, April 2022\.
 [doi:10\.1016/j\.celrep\.2022\.110586](https://doi.org/10.1016/j.celrep.2022.110586)\.  
+* Keisuke Kaneko, Christopher B\. Currin, Kevin M\. Goff, Eric R\. Wengert, Ala Somarowthu, Tim P\. Vogels, and Ethan M\. Goldberg\.
+Developmentally regulated impairment of parvalbumin interneuron synaptic transmission in an experimental model of Dravet syndrome\.
+*Cell Reports*, 38\(13\):110580, March 2022\.
+[doi:10\.1016/j\.celrep\.2022\.110580](https://doi.org/10.1016/j.celrep.2022.110580)\.  
 * Marja\-Leena Linne\.
 Neuroinformatics and Computational Modelling as Complementary Tools for Neurotoxicology Studies\.
 *Basic &amp; Clinical Pharmacology &amp; Toxicology*, 123:56–61, September 2018\.
@@ -256,6 +318,10 @@ A stepwise neuron model fitting procedure designed for recordings with high spat
 On the Use of a Multimodal Optimizer for Fitting Neuron Models\. Application to the Cerebellar Granule Cell\.
 *Frontiers in Neuroinformatics*, 15:663797, June 2021\.
 [doi:10\.3389/fninf\.2021\.663797](https://doi.org/10.3389/fninf.2021.663797)\.  
+* Stefano Masoli, Martina Francesca Rizza, Marialuisa Tognolina, Francesca Prestori, and Egidio D'Angelo\.
+Computational models of neurotransmission at cerebellar synapses unveil the impact on network computation\.
+*Frontiers in Computational Neuroscience*, 16:1006989, October 2022\.
+[doi:10\.3389/fncom\.2022\.1006989](https://doi.org/10.3389/fncom.2022.1006989)\.  
 * Robert Meyer and Klaus Obermayer\.
 Pypet: A Python Toolkit for Data Management of Parameter Explorations\.
 *Frontiers in Neuroinformatics*, August 2016\.
@@ -266,16 +332,20 @@ Optimizing computer models of corticospinal neurons to replicate in vitro dynami
 [doi:10\.1152/jn\.00570\.2016](https://doi.org/10.1152/jn.00570.2016)\.  
 * Max Nolte, Michael W\. Reimann, James G\. King, Henry Markram, and Eilif B\. Muller\.
 Cortical reliability amid noise and chaos\.
-*Nature Communications*, 10\(1\):3792, December 2019\.
+*Nature Communications*, 10\(1\):3792, August 2019\.
 [doi:10\.1038/s41467\-019\-11633\-8](https://doi.org/10.1038/s41467-019-11633-8)\.  
+* Michalis Pagkalos, Spyridon Chavlis, and Panayiota Poirazi\.
+Introducing the Dendrify framework for incorporating dendrites to spiking neural networks\.
+*Nature Communications*, 14\(1\):131, January 2023\.
+[doi:10\.1038/s41467\-022\-35747\-8](https://doi.org/10.1038/s41467-022-35747-8)\.  
 * Srikanth Ramaswamy, Cristina Colangelo, and Henry Markram\.
 Data\-Driven Modeling of Cholinergic Modulation of Neural Microcircuits: Bridging Neurons, Synapses and Network Activity\.
 *Frontiers in Neural Circuits*, 12:77, October 2018\.
 [doi:10\.3389/fncir\.2018\.00077](https://doi.org/10.3389/fncir.2018.00077)\.  
-* Elishai Ezra\-Tsur, Oren Amsalem, Lea Ankri, Pritish Patil, Idan Segev, and Michal Rivlin\-Etzion\.
-Realistic retinal modeling unravels the differential role of excitation and inhibition to starburst amacrine cells in direction selectivity\.
-*PLOS Computational Biology*, 17\(12\):e1009754, December 2021\.
-[doi:10\.1371/journal\.pcbi\.1009754](https://doi.org/10.1371/journal.pcbi.1009754)\.  
+* Rituparna Roy and Rishikesh Narayanan\.
+Ion\-channel degeneracy and heterogeneities in the emergence of complex spike bursts in CA3 pyramidal neurons\.
+*The Journal of Physiology*, pages JP283539, October 2022\.
+[doi:10\.1113/JP283539](https://doi.org/10.1113/JP283539)\.  
 * Gopal P\. Sarma, Adam Safron, and Nick J\. Hay\.
 Integrative Biological Simulation, Neuropsychology, and AI Safety\.
 January 2019\.
@@ -296,18 +366,10 @@ In *Proceedings of the Practice and Experience on Advanced Research Computing*, 
 Integrating the Allen Brain Institute Cell Types Database into Automated Neuroscience Workflow\.
 *Neuroinformatics*, 15\(4\):333–342, October 2017\.
 [doi:10\.1007/s12021\-017\-9337\-x](https://doi.org/10.1007/s12021-017-9337-x)\.  
-* Alper Yegenoglu, Anand Subramoney, Thorsten Hater, Cristian Jimenez\-Romero, Wouter Klijn, Aaron Perez Martin, Michiel van der Vlag, Michael Herty, Abigail Morrison, and Sandra Diaz\-Pier\.
-Exploring hyper\-parameter spaces of neuroscience models on high performance computers with Learning to Learn\.
-February 2022\.
-[arXiv:2202\.13822](https://arxiv.org/abs/2202.13822)\.  
-* Olivia Eriksson, Upinder Singh Bhalla, Kim T Blackwell, Sharon M Crook, Daniel Keller, Andrei Kramer, Marja\-Leena Linne, Ausra Saudargienė, Rebecca C Wade, and Jeanette Hellgren Kotaleski\.
-Combining hypothesis\- and data\-driven neuroscience modeling in FAIR workflows\.
-*eLife*, 11:e69013, July 2022\.
-[doi:10\.7554/eLife\.69013](https://doi.org/10.7554/eLife.69013)\.  
-* Peter Jedlicka, Alexander D\. Bird, and Hermann Cuntz\.
-Pareto optimality, economy–effectiveness trade\-offs and ion channel degeneracy: improving population modelling for single neurons\.
-*Open Biology*, 12\(7\):220073, July 2022\.
-[doi:10\.1098/rsob\.220073](https://doi.org/10.1098/rsob.220073)\.  
+* Alper Yegenoglu, Anand Subramoney, Thorsten Hater, Cristian Jimenez\-Romero, Wouter Klijn, Aarón Pérez Martín, Michiel van der Vlag, Michael Herty, Abigail Morrison, and Sandra Diaz\-Pier\.
+Exploring Parameter and Hyper\-Parameter Spaces of Neuroscience Models on High Performance Computers With Learning to Learn\.
+*Frontiers in Computational Neuroscience*, 16:885207, May 2022\.
+[doi:10\.3389/fncom\.2022\.885207](https://doi.org/10.3389/fncom.2022.885207)\.  
 * Jan\-Matthis Lueckmann, Giacomo Bassetto, Theofanis Karaletsos, and Jakob H\. Macke\.
 Likelihood\-free inference with emulator networks\.
 In Francisco Ruiz, Cheng Zhang, Dawen Liang, and Thang Bui, editors, *Proceedings of The 1st Symposium on Advances in Approximate Bayesian Inference*, volume 96 of Proceedings of Machine Learning Research, 32–53\. PMLR, 02 Dec 2019\.
@@ -316,10 +378,10 @@ URL: [https://proceedings\.mlr\.press/v96/lueckmann19a\.html](https://proceeding
 A Software Framework for Validating Neuroscience Models\.
 working paper or preprint, February 2022\.
 URL: [https://hal\.archives\-ouvertes\.fr/hal\-03586825](https://hal.archives-ouvertes.fr/hal-03586825)\.  
-* Peter Jedlicka, Alex Bird, and Hermann Cuntz\.
-Pareto optimality, economy\-effectiveness trade\-offs and ion channel degeneracy: improving population models of neurons\.
-2022\.
-URL: [https://arxiv\.org/abs/2203\.06391](https://arxiv.org/abs/2203.06391), [doi:10\.48550/ARXIV\.2203\.06391](https://doi.org/10.48550/ARXIV.2203.06391)\.  
+* Peter Jedlicka, Alexander D\. Bird, and Hermann Cuntz\.
+Pareto optimality, economy–effectiveness trade\-offs and ion channel degeneracy: improving population modelling for single neurons\.
+*Open Biology*, 12\(7\):220073, 2022\.
+URL: [https://royalsocietypublishing\.org/doi/abs/10\.1098/rsob\.220073](https://royalsocietypublishing.org/doi/abs/10.1098/rsob.220073), [arXiv:https://royalsocietypublishing\.org/doi/pdf/10\.1098/rsob\.220073](https://arxiv.org/abs/https://royalsocietypublishing.org/doi/pdf/10.1098/rsob.220073), [doi:10\.1098/rsob\.220073](https://doi.org/10.1098/rsob.220073)\.  
 
 
 ## Theses that use BluePyOpt
@@ -332,6 +394,9 @@ PhD thesis, Pázmány Péter Catholic University, 2021\.
 * Yadeesha Deerasooriya\.
 *Dynamic Clamp Analysis of Ion Channel Function*\.
 PhD thesis, The University Of Melbourne, 2019\.  
+* Jan\-Matthis Lückmann\.
+*Simulation\-Based Inference for Neuroscience and Beyond*\.
+PhD thesis, Eberhard Karls Universität Tübingen, 2022\.  
 
 
 ## Theses that mention BluePyOpt
