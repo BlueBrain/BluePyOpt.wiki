@@ -106,6 +106,10 @@ Efficient Low\-Pass Dendro\-Somatic Coupling in the Apical Dendrite of Layer 5 P
 Cerebellar Golgi cell models predict dendritic processing and mechanisms of synaptic plasticity\.
 *PLOS Computational Biology*, 16\(12\):e1007937, December 2020\.
 [doi:10\.1371/journal\.pcbi\.1007937](https://doi.org/10.1371/journal.pcbi.1007937)\.  
+* Stefano Masoli, Diana Sanchez\-Ponce, Nora Vrieler, Karin Abu\-Haya, Vitaly Lerner, Tal Shahar, Hermina Nedelescu, Martina Francesca Rizza, Ruth Benavides\-Piccione, Javier DeFelipe, Yosef Yarom, Alberto Munoz, and Egidio D'Angelo\.
+Human outperform mouse Purkinje cells in dendritic complexity and computational capacity\.
+Preprint, Neuroscience, March 2023\.
+[doi:10\.1101/2023\.03\.08\.531672](https://doi.org/10.1101/2023.03.08.531672)\.  
 * Stefano Masoli, Marialuisa Tognolina, Umberto Laforenza, Francesco Moccia, and Egidio D'Angelo\.
 Parameter tuning differentiates granule cell subtypes enriching transmission properties at the cerebellum input stage\.
 *Communications Biology*, 3\(1\):222, May 2020\.
